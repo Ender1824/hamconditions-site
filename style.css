@@ -1,0 +1,32 @@
+:root{color-scheme:dark;--ink:#eef2fb;--soft:#b3bfd9;--night:#0a1330;--panel:#13204a;--line:#2b3b6b;--day:#ffb84d;--wave:#8fe9f7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:var(--wave)}
+:focus-visible{outline:3px solid var(--day);outline-offset:3px;border-radius:4px}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--night);padding:8px 14px;z-index:1}
+.nav{border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:18px;align-items:center;min-height:60px}
+.nav a{color:var(--soft);text-decoration:none;font-weight:600;padding:8px 0}
+.nav a:hover,.nav a[aria-current]{color:var(--ink)}
+.nav .brand{color:var(--ink);margin-right:auto;display:flex;align-items:center;gap:10px}
+.nav img{border-radius:7px}
+/* Day fades into night across the hero, like the grey line on the app's map */
+.hero{padding:56px 0 52px;background:linear-gradient(100deg,#8a4d12 0,#5b3a35 22%,#1c2450 46%,var(--night) 72%)}
+.hero .icon{border-radius:27px;display:block}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.1;letter-spacing:-.02em;margin:24px 0 14px;text-wrap:balance}
+h2{font-size:23px;line-height:1.25;margin:38px 0 8px}
+.lead{font-size:19px;max-width:600px;margin:0 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:4px 44px;padding-top:10px}
+.card h2{margin-top:28px;color:var(--day)}.card p{margin:0}
+.band{background:var(--panel);border-radius:18px;padding:6px 26px 14px;margin-top:44px}.band h2{margin-top:20px}
+.credits{padding-left:20px}.credits li,.doc li{margin:7px 0}
+.note,.updated{color:var(--soft)}
+.doc{max-width:720px;margin:0 auto;padding:20px 20px 40px}
+.short{background:var(--panel);border-radius:14px;padding:16px 18px}
+details{border-bottom:1px solid var(--line)}
+summary{font-weight:650;cursor:pointer;padding:13px 0}details p{margin:0 0 16px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding:22px 0;margin-top:44px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:760px;margin:44px auto 0}.shots img{width:100%;height:auto;border-radius:9%/4.2%;border:1px solid var(--line)}
+@media(max-width:560px){.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.shots img{width:70%;flex:none;scroll-snap-align:center}}
+.shot{display:block;width:100%;height:auto;border-radius:10px;margin:18px 0}
